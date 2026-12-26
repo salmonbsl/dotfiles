@@ -7,3 +7,13 @@ refreshPeriod = "168h"
 type = "file"
 url = "https://raw.githubusercontent.com/Samillion/ModernZ/main/modernz-icons.ttf"
 refreshPeriod = "168h"
+
+[".config/mpv/scripts/chapter-make-read.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/dyphire/mpv-scripts/main/chapter-make-read.lua"
+refreshPeriod = "168h"
+
+[".config/mpv/scripts/thumbfast.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/po5/thumbfast/master/thumbfast.lua"
+refreshPeriod = "168h"
