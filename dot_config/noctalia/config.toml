@@ -1,29 +1,65 @@
 [theme]
 builtin = "Dracula"
 
-[bar.main]
+[bar.default]
 start = [
   "control-center",
   # "launcher",
   # "wallpaper",
   "workspaces",
+  "battery",
+  "temp",
+  "sysmon_cpu",
+  "sysmon_ram",
 ]
 center = ["clock"]
 end = [
-  "media",
+  # "media",
+  # "clipboard",
+  "brightness",
+  "volume",
+  "network",
+  "bluetooth",
+  # "battery",
   "tray",
   "notifications",
-  # "clipboard",
-  "network",
-  # "bluetooth",
-  "volume",
-  "brightness",
-  "battery",
+  "gap",
   "session",
 ]
+scale = 1.10
+position = "top"
+thickness = 35
 
 [widget.clock]
 format = "{:%a %b %d} {:%H:%M:%S}"
+
+[widget.tray]
+capsule = true
+capsule_fill = "surface"
+
+[widget.sysmon_cpu]
+glyph = "cpu"
+stat = "cpu_usage"
+type = "sysmon"
+
+[widget.sysmon_ram]
+glyph = "device-sd-card"
+stat = "ram_used"
+type = "sysmon"
+
+[widget.gap]
+type = "spacer"
+
+[widget.volume]
+show_label = false
+
+[widget.brightness]
+show_label = false
+
+[widget.session]
+capsule = true
+color = "on_primary"
+capsule_fill = "primary"
 
 [wallpaper]
 enabled = true
