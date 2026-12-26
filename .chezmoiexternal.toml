@@ -1,0 +1,9 @@
+[".config/mpv/scripts/modernz.lua"]
+type = "file"
+url = "https://raw.githubusercontent.com/Samillion/ModernZ/main/modernz.lua"
+refreshPeriod = "168h"
+
+[".config/mpv/fonts/modernz-icons.ttf"]
+type = "file"
+url = "https://raw.githubusercontent.com/Samillion/ModernZ/main/modernz-icons.ttf"
+refreshPeriod = "168h"
